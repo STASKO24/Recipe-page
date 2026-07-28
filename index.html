@@ -19,14 +19,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
 
   <!-- CSS -->
-  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="styles.css">
 
 </head>
 <body>
-
+<main class="wrapper">
 <article class="article">
   <img src="assets/images/image-omelette.jpeg" alt="A folded omelette filled with sautéed greens and roasted vegetables, served on a ceramic plate with a spread of red pepper sauce, garnished with fresh dill and cracked black pepper on a marble surface.">
-  <div class="article-section">
+  <div class="article-content">
     <section class="article-title">
       <h1>Simple Omelette Recipe</h1>
       <p class="article-section-description"> An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked
@@ -70,7 +70,7 @@
     <hr>
     <section class="article-section">
       <h2> Instructions</h2>
-      <ol class="article-list">
+      <ol class="article-list ordered-list">
         <li> <strong> Beat the eggs: </strong> In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed.
           You can add a tablespoon of water or milk for a fluffier texture.
         </li>
@@ -95,26 +95,28 @@
       <p class="article-section-description">   The table below shows nutritional values per serving without the additional fillings.
       </p>
       <table class="article-tabel">
-        <caption class="visually-hidden">Nutritional values per serving, without additional fillings</caption>
+        <caption class="sr-only">Nutritional values per serving, without additional fillings</caption>
+        <tbody>
         <tr>
           <td>Calories</td>
-          <td>277kcal</td>
+          <td id="table-value">277kcal</td>
         </tr>
-        <tr>
           <td>Carbs</td>
-          <td>0g</td>
+          <td id="table-value">0g</td>
         </tr>
-        <tr>
+        <tr >
           <td>Protein</td>
-          <td>20g</td>
+          <td id="table-value">20g</td>
         </tr>
         <tr>
           <td>Fat</td>
-          <td>22g</td>
+          <td id="table-value">22g</td>
         </tr>
+        </tbody>
       </table>
     </section>
   </div>
 </article>
+</main>
 </body>
 </html>
